@@ -13,3 +13,4 @@ while(a!=b):
     else:
         break
 print("you guessed correct")
+print("----GAME OVER----")
